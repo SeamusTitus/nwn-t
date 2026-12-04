@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NCN // Night City News</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@600;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- Top Telemetry Bar -->
+  <div class="top-telemetry">
+    <div class="container telemetry-inner">
+      <div class="telemetry-left">
+        <span class="live-dot"></span>
+        <span>NCN SATELLITE UPLINK // LIVE</span>
+      </div>
+      <div class="telemetry-right">
+        <span id="meta-date">LOADING DATE...</span>
+        <span class="divider">|</span>
+        <span id="meta-weather">LOADING WEATHER...</span>
+        <span class="divider">|</span>
+        <span class="threat-badge">NCPD THREAT: <strong id="meta-threat">--</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" id="home-link">
+        <div class="brand-logo">NCN</div>
+        <div class="brand-text">
+          <h1>NIGHT CITY NEWS</h1>
+          <p>TRUTH AT THE SPEED OF LIGHT // EST. 2021</p>
+        </div>
+      </a>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="SEARCH ARCHIVES (E.G. ARASAKA, WATSON)..." />
+      </div>
+    </div>
+  </header>
+
+  <!-- Breaking News Ticker -->
+  <div class="ticker-bar">
+    <div class="ticker-label">BREAKING</div>
+    <div class="ticker-track">
+      <div class="ticker-content" id="ticker-content">
+        CONNECTING TO NIGHT CITY WIRE...
+      </div>
+    </div>
+  </div>
+
+  <!-- Corpo Stock Ticker -->
+  <div class="stock-bar">
+    <div class="container stock-inner" id="stock-list">
+      <!-- Populated via JS -->
+    </div>
+  </div>
+
+  <!-- Category Navigation -->
+  <nav class="category-nav">
+    <div class="container nav-inner" id="category-tabs">
+      <!-- Populated via JS -->
+    </div>
+  </nav>
+
+  <!-- Main Workspace -->
+  <main class="container main-layout">
+    <!-- Left/Center: Feed OR Single Article -->
+    <section class="content-area" id="content-area">
+      <div class="loading-box">ESTABLISHING NETLINK CONNECTION...</div>
+    </section>
+
+    <!-- Right Sidebar: Ads & Wire Index -->
+    <aside class="sidebar">
+      <div class="sidebar-widget">
+        <h3 class="widget-title">NIGHT CITY WIRE</h3>
+        <ul class="wire-list" id="wire-list">
+          <!-- Populated via JS -->
+        </ul>
+      </div>
+
+      <div class="sidebar-widget" id="ads-container">
+        <!-- Populated via JS -->
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>NCN BROADCASTING CORP // NIGHT CITY, FREE STATE OF NORTHERN CALIFORNIA</p>
+      <p class="disclaimer">DISCLAIMER: NCN IS NOT RESPONSIBLE FOR CYBERWARE GLITCHES RESULTING FROM VIEWING THIS TERMINAL.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

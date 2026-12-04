@@ -1,0 +1,57 @@
+[
+  {
+    "id": "watson-lockdown-2077",
+    "featured": true,
+    "category": "NCPD & STREET",
+    "headline": "Watson District Lockdown Lifted After Maelstrom-NCPD Standoff",
+    "subhead": "Three MaxTac AVs deployed near All Foods plant; civilian casualties reported as 'minimal.'",
+    "author": "Gillean Jordan",
+    "dateline": "WATSON, NIGHT CITY",
+    "date": "2077-08-14",
+    "image": "",
+    "tags": ["Watson", "NCPD", "Maelstrom", "MaxTac"],
+    "body": [
+      "Night City Police Department officials lifted the 14-hour perimeter lockdown around Northside early this morning following a violent confrontation involving heavily chromed Maelstrom gangers.",
+      "Eyewitnesses report sustained automatic gunfire and at least two EMP detonations near an abandoned industrial sector just after midnight. Local grid power flickered across Kabuki for nearly twenty minutes.",
+      "## Official Statement",
+      "> 'The situation was contained swiftly by tactical units. Residents are reminded to stay clear of active crime scenes and report unlicensed military-grade cyberware.' — NCPD Spokesperson Lt. M. Vasquez",
+      "Despite NCPD claims that the incident was a routine anti-gang sweep, anonymous NetWatch sources suggest an unknown crew of edgerunners may have triggered the firefight while extracting corporate hardware.",
+      "Street-level fixers declined to comment on the record, though black-market prices for Militech optics reportedly dropped overnight."
+    ]
+  },
+  {
+    "id": "arasaka-waterfront-fire",
+    "featured": false,
+    "category": "CORPORATE",
+    "headline": "Unexplained Fire Guts Arasaka Logistics Pier 4",
+    "subhead": "Corpo security bars NCPD Fire Division from entering the perimeter.",
+    "author": "Arturo Jenkins",
+    "dateline": "CORPO PLAZA",
+    "date": "2077-08-12",
+    "image": "",
+    "tags": ["Arasaka", "Waterfront", "Sabotage"],
+    "body": [
+      "A four-alarm chemical fire engulfed Warehouse 4B at the Arasaka Waterfront facility late Tuesday evening, sending thick plumes of toxic black smoke drifting over Heywood.",
+      "Arasaka private security forces established a lethal-force cordon within four minutes of the initial explosion, turning away municipal fire responders.",
+      "> 'We have our own suppression teams. Any unauthorized personnel crossing the yellow line will be treated as industrial saboteurs.' — Arasaka Security Briefing",
+      "Stock dipped 4.2% at market open before stabilizing. Rumors on local netsites claim the facility stored experimental neural-link prototypes."
+    ]
+  },
+  {
+    "id": "synth-rain-warning",
+    "featured": false,
+    "category": "CITY & TECH",
+    "headline": "Tech Alert: Acid Rain Corroding Budget Subdermal Plating",
+    "subhead": "Ripperdocs report a 40% spike in rust-lock and cheap chrome rejection.",
+    "author": "Dr. Mina Sato",
+    "dateline": "LITTLE CHINA",
+    "date": "2077-08-10",
+    "image": "",
+    "tags": ["Cyberware", "Weather", "Ripperdocs"],
+    "body": [
+      "Meteorological sensors indicate this week's acid rain fronts carry higher sulfur concentrations than usual due to heavy refinery output in the Biotechnica Flats.",
+      "Several Little China ripperdocs are warning citizens running budget or second-hand cyberlimbs to apply protective polymer sealant before stepping outdoors.",
+      "Symptoms of acid-induced micro-fracturing include joint stiffness, sensory static, and involuntary trigger-finger spasms."
+    ]
+  }
+]

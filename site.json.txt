@@ -1,0 +1,38 @@
+{
+  "inUniverseDate": "AUG 14, 2077",
+  "weather": "ACID RAIN // 34°C",
+  "ncpdThreatLevel": "ELEVATED (ORANGE)",
+  "ticker": [
+    "NCPD ISSUES TRAVEL ADVISORY FOR WATSON FOLLOWING KABUKI MARKET SHOOTOUT",
+    "ARASAKA DENIES RUMORS OF DATA BREACH AT WATERFRONT WAREHOUSE",
+    "TRAUMA TEAM ANNOUNCES 12% PREMIUM HIKE FOR PLATINUM COVERAGE",
+    "BIOTECHNICA RECALLS BATCH #409 SYNTH-MEAT IN SANTO DOMINGO"
+  ],
+  "stocks": [
+    { "symbol": "ARSK", "name": "Arasaka", "price": "1,420.50", "change": "-4.2%", "up": false },
+    { "symbol": "MLTC", "name": "Militech", "price": "988.10", "change": "+2.8%", "up": true },
+    { "symbol": "TRMA", "name": "Trauma Team", "price": "612.00", "change": "+1.4%", "up": true },
+    { "symbol": "KTAO", "name": "Kang Tao", "price": "445.75", "change": "-0.9%", "up": false },
+    { "symbol": "BTCH", "name": "Biotechnica", "price": "310.20", "change": "+0.3%", "up": true }
+  ],
+  "ads": [
+    {
+      "sponsor": "KIROSHI OPTICS",
+      "headline": "SEE WHAT THEY'RE HIDING.",
+      "copy": "Upgrade to Kiroshi Mk.3 today. 0% APR financing for verified Night City residents.",
+      "tag": "SPONSORED"
+    },
+    {
+      "sponsor": "ALL FOODS",
+      "headline": "REAL TASTE. ZERO REGRETS.",
+      "copy": "Now with 14% real soy protein! Visit our Watson or Westbrook mega-outlets.",
+      "tag": "CORPO AD"
+    },
+    {
+      "sponsor": "TRAUMA TEAM",
+      "headline": "SECONDS COUNT. CREDITS TALK.",
+      "copy": "Don't bleed out in an alley. Platinum coverage guarantees 3-minute AV extraction.",
+      "tag": "MEDICAL"
+    }
+  ]
+}
